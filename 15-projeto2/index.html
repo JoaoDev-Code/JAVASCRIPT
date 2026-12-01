@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Lanchonete JS</title>
+</head>
+<body>
+
+    <header>
+        <h1>🍔 Lanchonete do JS</h1>
+        <p>Escolha seus produtos e faça seu pedido!</p>
+    </header>
+
+    <main>
+
+        <section class="cardapio">
+            <h2>Nosso Cardápio</h2>
+
+            <div id="lista-produtos" class="produtos"></div>
+        </section>
+
+        <section class="carrinho">
+            <h2>🛒 Meu Carrinho</h2>
+
+            <div id="lista-carrinho">
+                <p class="vazio">Seu carrinho está vazio!</p>
+            </div>
+
+            <div class="resumo">
+                <p>Quantidade: <span id="quantidade">0</span></p>
+
+                <h3>Total: <span id="total">R$ 0,00</span></h3>
+
+                <button id="finalizar">Finalizar pedido</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
